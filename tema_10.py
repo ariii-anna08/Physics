@@ -59,7 +59,7 @@ p1, = plot(x, f1(x),'r', label='Funcion 1')
 p2, = plot(x, f2(x), 'g', label='Funcion 2') 
 p3, = plot(x, f3(x), 'b', label='Funcion 3')
 legend(prop = {'size':10}, loc = 'upper right')
-
+clf()
 
 # Importo el módulo de numeros aleatorios de scipy
 from numpy import random
@@ -100,11 +100,3 @@ axvline(20, color='r')
 axhspan(0, 2, alpha=0.3, color='b')
 axvspan(60, 80, alpha=0.3, color='g')
 clf()
-
-
-
-x = arange(0, 10*pi, 0.1)
-p1, = plot(x, f1(x),'r', label='Funcion 1')
-p2, = plot(x, f2(x), 'g', label='Funcion 2') 
-p3, = plot(x, f3(x), 'b', label='Funcion 3')
-legend(prop = {'size':10}, loc = 'upper right')
